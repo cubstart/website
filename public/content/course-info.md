@@ -53,8 +53,8 @@ The weekly lectures are intended to give an introduction to the contents covered
 **iOS**:
 | **Weight**  | **Assignment**                          |
 | ----------- | --------------------------------------- |
-| 25%         | Attendance             |
-| 25%         | Labs (Gradescope submissions)           |
+| 25%         | Attendance                              |
+| 25%         | Labs                                    |
 | 50%         | Final Project                           |
 
 To pass, you will need >= 70%. This course is fast-paced and highly cumulative. Your success will depend on your active and consistent participation. However, we understand that emergencies and personal matters do come up.
