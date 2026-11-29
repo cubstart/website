@@ -53,7 +53,7 @@ The weekly lectures are intended to give an introduction to the contents covered
 **iOS**:
 | **Weight**  | **Assignment**                          |
 | ----------- | --------------------------------------- |
-| 25%         | Attendance (lab check-off)              |
+| 25%         | Attendance             |
 | 25%         | Labs (Gradescope submissions)           |
 | 50%         | Final Project                           |
 
