@@ -28,7 +28,7 @@ Please complete both of these before September 23:
 | 9 | 11/18 | React [Slides](https://docs.google.com/presentation/d/1g79c6YeI6ePmeIBbKv-015OKj8vI1-bEQIGQIhk59CQ/edit?usp=sharing) | [Final Project](#/hw/web/spec-fa26) |
 | 10 | 11/25 | No lecture (Thanksgiving) | |
 | 11 | 12/2 | No lecture | |
-| 12 | 12/9 | Demo Day | |
+| 12 | TBD | Demo Day (During Dead Week) | |
 
 ## Policies
 
