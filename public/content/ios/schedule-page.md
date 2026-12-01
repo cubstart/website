@@ -33,5 +33,5 @@ Please complete both of these before September 21:
 | 7    | 11/2/2026  | Animations [Slides](https://docs.google.com/presentation/d/1BdNJAj7CBcf979vHQeXg9WRYoT8oSLQ4/edit?usp=sharing&ouid=105494765778599787195&rtpof=true&sd=true) | Final Project Checkpoint 2 |
 | 8    | 11/9/2026  | Swift Concurrency & API Integration [Slides](https://docs.google.com/presentation/d/1gic6GLT9kp2pBFIAiw2_lqFpLQ_YWYRj/edit?usp=sharing&ouid=100204521580535217783&rtpof=true&sd=true) | Final Project Checkpoint 3 |
 | 9    | 11/16/2026 | SwiftData [Slides](https://docs.google.com/presentation/d/16lUHZaugFKklpsEU7IOFtkAHMAMP8Jel/edit?usp=sharing&ouid=100204521580535217783&rtpof=true&sd=true) [Video](https://youtu.be/bM9zROoq1iQ) | Final Project Checkpoint 4 |
-| 10   | 11/23/2026 | Firebase | Final Project Checkpoint 5 |
+| 10   | 11/23/2026 | Firebase [Slides](https://docs.google.com/presentation/d/1JW-Mijow3OxnZt96yZiNC7cOxr0ccdvC/edit?usp=sharing&ouid=105494765778599787195&rtpof=true&sd=true) | Final Project Checkpoint 5 |
 | 11   | 11/30/2026 | Demo Day!!! |  |
