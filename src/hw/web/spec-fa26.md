@@ -32,10 +32,23 @@ If your idea is inappropriate, we will email you and ask you to resubmit the for
 
 <br>
 
-## Part 2: Final Project Development + Presentation
-<b>Deadline:</b> Demo Day! (details coming soon), during Dead Week, 45 points
+## Part 2: Demo Video **[NEW INFO PLEASE READ]**
+**Deadline:** Thursday, December 10 @ 6:00PM
 
-No online submission, you must present at Demo Day. If you have a time conflict, contact us.
+**Grade:** 5 points
+
+_<b>Action Item:</b> Submit a screen recording of you going through all pages of your website and showing its functionalities to the Gradescope assignment. No talking or explanations should be included._
+
+One person should submit this assignment and add the other team members as collaborators in Gradescope.
+
+<br>
+
+## Part 3: Final Project Development + Presentation
+**Deadline:** Demo Day (Gateway B1012, Thursday, December 10, 6-8PM)
+
+**Grade:** 40 points
+
+If you have a time conflict, make a private Ed post before Demo Day, and it will be excused. If your whole group cannot make it, submit a video of your presentation [here](https://forms.gle/PiL3xXQpC9gcuNHS7).
 
 On Demo Day, you will present your project to the class! Students will be split into cohorts and you will get the chance to view and share projects! **Prepare a 1.5 minute demo + presentation.** Please focus your demo and de-emphasize any slide deck or business pitch (although these are allowed). Walk us through a demo of your project, talk about how you created it, what technologies you used, what roadblocks you came across and how you solved them, what you could improve upon with more time, other functionalities that would be cool to implement, etc.
 
